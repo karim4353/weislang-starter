@@ -1,0 +1,1 @@
+funktion faktorial(n: zahl) -> zahl { wenn n <= 1 { zurückgeben 1; } sonst { zurückgeben n * faktorial(n - 1); } } funktion main() -> zahl { zurückgeben faktorial(5); }

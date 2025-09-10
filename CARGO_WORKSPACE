@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "crates/compiler",
+    "crates/runtime",
+    "crates/tools/weispm",
+    "crates/tools/weis-lsp",
+    "crates/tools/formatter",
+]

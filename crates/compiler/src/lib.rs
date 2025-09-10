@@ -1,0 +1,9 @@
+pub mod cli;
+pub mod lexer;
+pub mod parser;
+pub mod ast;
+pub mod semantics;
+pub mod ir;
+pub mod codegen;
+pub mod interp;
+pub mod borrow_checker;
